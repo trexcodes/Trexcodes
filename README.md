@@ -239,16 +239,27 @@ Cloud computing and deployment experiments.
 
 <!-- =============== CONTRIBUTIONS =============== -->
 
+
+<!-- =============== CONTRIBUTION ACTIVITY =============== -->
+
 <p>
-  <img src="./assets/contribution-activity.svg" width="100%" alt="Contribution Activity">
+  <img src="./assets/contribution-activity.svg"
+       width="100%"
+       alt="Contribution Activity">
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=trexcodes&bg_color=0D1117&color=FFFFFF&line=DC143C&point=DC143C&area=true&hide_border=true" />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=trexcodes&bg_color=0D1117&color=FFFFFF&line=DC143C&point=FF4569&area=true&area_color=590014&hide_border=true&custom_title=TREXCODES%20-%20CONTRIBUTION%20ACTIVITY"
+    alt="GitHub Contribution Activity">
 </p>
-
-<br>
-
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/trexcodes/trexcodes/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="Crimson Contribution Snake">
+</p>
 <!-- =============== CONNECT =============== -->
 
 <h2 align="center">Connect With Me</h2>
