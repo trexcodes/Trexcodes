@@ -5,7 +5,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:590014,100:DC143C&height=200&section=header&text=TREXCODES&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%E2%80%A2%20BUILD%20%E2%80%A2%20DEPLOY%20%E2%80%A2%20REPEAT&descAlignY=60&descSize=16" />
 </p>
 
-<h1 align="center">👨‍💻 Raj Mahto</h1>
+<h1 align="center">👨‍💻 TREX</h1>
 
 <h3 align="center">
   Aspiring AI & Cloud Engineer | Full-Stack Developer | Tech Enthusiast
@@ -27,6 +27,53 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
+
+
+<h2>🔻 About Me</h2>
+
+<table>
+<tr>
+<td width="55" align="center">
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23DC143C" width="36" height="36">
+</td>
+<td><b>B.Tech Computer Science & Engineering (2023–2027)</b></td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://api.iconify.design/lucide/laptop.svg?color=%23DC143C" width="36" height="36">
+</td>
+<td><b>Full-Stack Development</b></td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23DC143C" width="36" height="36">
+</td>
+<td><b>Exploring AI & Machine Learning</b></td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://api.iconify.design/lucide/cloud.svg?color=%23DC143C" width="36" height="36">
+</td>
+<td><b>Learning Cloud Computing and AWS</b></td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%23DC143C" width="36" height="36">
+</td>
+<td><b>Cybersecurity and Ethical Hacking</b></td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://api.iconify.design/lucide/rocket.svg?color=%23DC143C" width="36" height="36">
+</td>
+<td><b>Building practical projects</b></td>
+</tr>
+</table>
 
 <h2>🔻 About Me</h2>
 
