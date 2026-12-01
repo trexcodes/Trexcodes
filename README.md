@@ -1,5 +1,5 @@
 
-# 👨‍💻 Raj Mahto
+# 👨‍💻 TREX
 
 <h3 align="center">Aspiring AI & Cloud Engineer | Full-Stack Developer</h3>
 
