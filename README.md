@@ -1,11 +1,13 @@
 
-<!-- =============== TREXCODES PROFILE =============== -->
+<!-- =============== HEADER =============== -->
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:590014,100:DC143C&height=200&section=header&text=TREXCODES&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%E2%80%A2%20BUILD%20%E2%80%A2%20DEPLOY%20%E2%80%A2%20REPEAT&descAlignY=60&descSize=16" />
 </p>
 
-<h1 align="center">👨‍💻 TREX</h1>
+<h1 align="center">
+  <span style="color:white">Raj</span> Mahto
+</h1>
 
 <h3 align="center">
   Aspiring AI & Cloud Engineer | Full-Stack Developer | Tech Enthusiast
@@ -17,84 +19,79 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Developer-In_Progress-DC143C?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Cloud%20%7C%20Development-161B22?style=for-the-badge&logo=target&logoColor=DC143C" />
+  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Cloud%20%7C%20Development-161B22?style=for-the-badge" />
 </p>
 
 <br>
 
-<!-- =============== ABOUT + TECH STACK =============== -->
+<!-- =============== ABOUT ME + TECH STACK =============== -->
 
 <table width="100%">
 <tr>
+
 <td width="50%" valign="top">
 
-
-<h2>🔻 About Me</h2>
+<p>
+  <img src="./assets/about-me.svg" width="100%" alt="About Me">
+</p>
 
 <table>
 <tr>
 <td width="55" align="center">
-<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23DC143C" width="36" height="36">
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23DC143C" width="36">
 </td>
-<td><b>B.Tech Computer Science & Engineering (2023–2027)</b></td>
+<td>B.Tech Computer Science & Engineering (2023–2027)</td>
 </tr>
 
 <tr>
 <td align="center">
-<img src="https://api.iconify.design/lucide/laptop.svg?color=%23DC143C" width="36" height="36">
+<img src="https://api.iconify.design/lucide/laptop.svg?color=%23DC143C" width="36">
 </td>
-<td><b>Full-Stack Development</b></td>
+<td>Full-Stack Development</td>
 </tr>
 
 <tr>
 <td align="center">
-<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23DC143C" width="36" height="36">
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23DC143C" width="36">
 </td>
-<td><b>Exploring AI & Machine Learning</b></td>
+<td>Exploring AI & Machine Learning</td>
 </tr>
 
 <tr>
 <td align="center">
-<img src="https://api.iconify.design/lucide/cloud.svg?color=%23DC143C" width="36" height="36">
+<img src="https://api.iconify.design/lucide/cloud.svg?color=%23DC143C" width="36">
 </td>
-<td><b>Learning Cloud Computing and AWS</b></td>
+<td>Learning Cloud Computing and AWS</td>
 </tr>
 
 <tr>
 <td align="center">
-<img src="https://api.iconify.design/lucide/shield-check.svg?color=%23DC143C" width="36" height="36">
+<img src="https://api.iconify.design/lucide/shield-check.svg?color=%23DC143C" width="36">
 </td>
-<td><b>Cybersecurity and Ethical Hacking</b></td>
+<td>Cybersecurity and Ethical Hacking</td>
 </tr>
 
 <tr>
 <td align="center">
-<img src="https://api.iconify.design/lucide/rocket.svg?color=%23DC143C" width="36" height="36">
+<img src="https://api.iconify.design/lucide/rocket.svg?color=%23DC143C" width="36">
 </td>
-<td><b>Building practical projects</b></td>
+<td>Building practical projects</td>
 </tr>
 </table>
-
-<h2>🔻 About Me</h2>
-
-- 🎓 B.Tech CSE (2023–2027)
-- 💻 Full-Stack Development
-- 🤖 Exploring AI & Machine Learning
-- ☁️ Learning AWS & Cloud Computing
-- 🔐 Cybersecurity & Ethical Hacking
-- 🚀 Building practical projects
 
 <br>
 
 <blockquote>
-  <b>Build. Break. Learn. Improve. Repeat.</b>
+<b>Build. Break. Learn. Improve. Repeat.</b>
 </blockquote>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h2>🔻 Tech Stack</h2>
+<p>
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack">
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,nodejs,express,mysql,mongodb,git,github,linux,aws&theme=dark" />
@@ -106,40 +103,104 @@
 
 <br>
 
-<!-- =============== PROJECTS + STATS =============== -->
+<!-- =============== PROJECTS + STATISTICS =============== -->
+
+<p>
+  <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects">
+</p>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<h2>🔻 Featured Projects</h2>
+<h3>
+<img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%23DC143C" width="32">
+CloudCart
+</h3>
+
+Full-stack e-commerce application with product management, cart and checkout.
+
+<b>Tech:</b> Node.js · Express · MySQL
+
+</td>
+<td width="50%" valign="top">
+
+<h3>
+<img src="https://api.iconify.design/lucide/send.svg?color=%23DC143C" width="32">
+Telegram Bots
+</h3>
+
+Automation, file-sharing and channel management systems.
+
+<b>Tech:</b> Python · MongoDB · Telethon
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>
+<img src="https://api.iconify.design/lucide/cloud.svg?color=%23DC143C" width="32">
+AWS Labs
+</h3>
+
+Cloud computing and deployment experiments.
+
+<b>Tech:</b> AWS · Cloud Computing
+
+</td>
+<td width="50%" valign="top">
+
+<h3>
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23DC143C" width="32">
+AI/ML Projects
+</h3>
+
+Machine learning experiments and implementations.
+
+<b>Tech:</b> Python · Machine Learning
+
+</td>
+</tr>
+</table>
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+<p>
+  <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects">
+</p>
 
 <table width="100%">
 <tr>
 <td>
-
-**🛒 CloudCart**
-
-Full-stack e-commerce application.
-
+<h3>
+<img src="https://api.iconify.design/lucide/shopping-cart.svg?color=%23DC143C" width="30">
+CloudCart
+</h3>
+Full-stack e-commerce application with product management, cart and orders.
 </td>
 </tr>
+
 <tr>
 <td>
-
-**🤖 Telegram Bots**
-
-Automation and file-sharing systems.
-
+<h3>
+<img src="https://api.iconify.design/lucide/send.svg?color=%23DC143C" width="30">
+Telegram Bots
+</h3>
+Automation, file-sharing and channel management systems.
 </td>
 </tr>
+
 <tr>
 <td>
-
-**☁️ AWS Labs**
-
+<h3>
+<img src="https://api.iconify.design/lucide/cloud.svg?color=%23DC143C" width="30">
+AWS Labs
+</h3>
 Cloud computing and deployment experiments.
-
 </td>
 </tr>
 </table>
@@ -148,7 +209,9 @@ Cloud computing and deployment experiments.
 
 <td width="50%" valign="top">
 
-<h2>🔻 GitHub Statistics</h2>
+<p>
+  <img src="./assets/github-statistics.svg" width="100%" alt="GitHub Statistics">
+</p>
 
 <p align="center">
   <img width="100%" src="https://github-readme-stats.vercel.app/api?username=trexcodes&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DC143C&icon_color=DC143C&text_color=FFFFFF&rank_icon=github" />
@@ -164,9 +227,9 @@ Cloud computing and deployment experiments.
 
 <br>
 
-<!-- =============== LANGUAGE STATS =============== -->
+<!-- =============== TOP LANGUAGES =============== -->
 
-<h2 align="center">🔻 Most Used Languages</h2>
+<h2 align="center">Most Used Languages</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trexcodes&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=DC143C&text_color=FFFFFF" />
@@ -174,9 +237,11 @@ Cloud computing and deployment experiments.
 
 <br>
 
-<!-- =============== CONTRIBUTION GRAPH =============== -->
+<!-- =============== CONTRIBUTIONS =============== -->
 
-<h2 align="center">🔻 Contribution Activity</h2>
+<p>
+  <img src="./assets/contribution-activity.svg" width="100%" alt="Contribution Activity">
+</p>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=trexcodes&bg_color=0D1117&color=FFFFFF&line=DC143C&point=DC143C&area=true&hide_border=true" />
@@ -186,7 +251,7 @@ Cloud computing and deployment experiments.
 
 <!-- =============== CONNECT =============== -->
 
-<h2 align="center">🔻 Connect With Me</h2>
+<h2 align="center">Connect With Me</h2>
 
 <p align="center">
   <a href="https://github.com/trexcodes">
