@@ -250,8 +250,8 @@ Cloud computing and deployment experiments.
 
 <p align="center">
   <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=trexcodes&bg_color=090909&color=FFFFFF&line=FF1744&point=FF4D6D&area=true&area_color=590014&hide_border=true"
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=trexcodes&bg_color=0D1117&color=FFFFFF&line=DC143C&point=FF4569&area=true&area_color=590014&hide_border=true&custom_title=TREXCODES%20-%20CONTRIBUTION%20ACTIVITY"
     alt="GitHub Contribution Activity">
 </p>
 <p align="center">
