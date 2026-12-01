@@ -18,9 +18,8 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: trexcodes
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=FF1744&color_dots=2D333B,6E102B,A30F3C,DC143C,FF4D6D
-
+         outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=FF1744&color_dots=555555,FFB3C1,FF6685,FF1744,8B001F
       - name: Publish Snake Animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
